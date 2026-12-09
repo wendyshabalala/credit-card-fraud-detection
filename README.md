@@ -47,7 +47,7 @@ It also highlighted why recall is important in fraud detection, where failing to
 
 **Project Files**
 
-* fraud_detection_analysis.ipynb – Jupyter Notebook containing the analysis and modelling process.
+- [fraud_detection_analysis.ipynb](fraud_detection_analysis.ipynb) – Jupyter Notebook containing the analysis and modelling process.
 
 Author
 
